@@ -1,15 +1,15 @@
-World of Mochi Wiki
+
 Welcome to the official World of Mochi Wiki! This page is your one-stop source for all information about the game, its features, and how to play. Whether you're new to the game or a seasoned player, this guide will help you get started and make the most out of your experience!
 
 Game Overview
 World of Mochi is a fun and charming Tic-Tac-Toe game with a bubbly aesthetic. The game can be played in Solo Mode against an AI or in Co-op Mode with a friend. It features a unique and interactive user interface, a local leaderboard to track high scores, and a cute pixelated design that makes the game enjoyable for players of all ages.
 
-Features
+**Features**
 Game Modes
 Solo Mode:
 Play against an AI opponent and test your Tic-Tac-Toe skills. The game will ask you to enter a username, and you can begin playing immediately after.
 
-Co-op Mode:
+**Co-op Mode:**
 Play with a friend! The game will automatically split the screen into two halves, and both players will be asked for their usernames before the game begins. This mode allows you and your friend to play Tic-Tac-Toe on separate grids, making it fun and interactive.
 
 Gameplay Instructions
